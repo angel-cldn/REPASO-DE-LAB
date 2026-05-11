@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas de Multiplicar</title>
+
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="TABLES.css">
+</head>
+<body>
+
+    <!-- HEADER PRINCIPAL -->
+    <header>
+        <h1>TABLAS DE MULTIPLICAR EN CARDS ANIMADOS</h1>
+    </header>
+
+    <!-- SECCIÓN DEL FORMULARIO -->
+    <section class="form-section">
+
+        <!-- Formulario para ingresar datos -->
+        <form id="tableForm">
+
+            <!-- Cantidad de tablas -->
+            <label for="cantidad">Cantidad de tablas:</label>
+            <input type="number" id="cantidad" min="1" required>
+
+            <!-- Límite de multiplicación -->
+            <label for="limite">Límite:</label>
+            <input type="number" id="limite" min="1" required>
+
+            <!-- Botón para generar -->
+            <button type="submit">Generar Tablas</button>
+
+        </form>
+    </section>
+
+    <!-- SECCIÓN DONDE SE MOSTRARÁN LAS TABLAS -->
+    <section id="resultado"></section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>
+        ©copy Angel Santiago R. González Fecha de creación: 11/05/2026
+        </p>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="TABLES.js"></script>
+
+</body>
+</html>
